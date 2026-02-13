@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kuis ke 2</title>
+</head>
+
+<body>
+  <!-- 
+      Buatlah sistem passing grade
+      siswa dinyatakan lulus ketika memenuhi syarat sebagai berikut
+      1. nilai teori 75
+      2. nilai praktek minimal 80
+      3. kehadiran minimal 90%
+      4. Tidak melakukan pelanggaran berat
+
+      ketentuan
+      jika rata-rata > 90 maka lulus dengan predikat sangat baik
+      rata-rata >85 Lulus dengan predikat baik
+      selain itu Lulus
+
+      kehadiran kurang dari 90% Tidak lulus (kehadiran kurang)
+      nilai teori kurang dari 75 Tidak lulus (Teori kurang)
+      nilai praktek kurang dari 80 Tidak lulus (Praktek kurang)
+      Jika ada pelanggaran berat Tidak lulus (Pelanggaran disiplin)
+
+      Out put 
+      Nama : Reza Ibrahim
+      Rata-rata : 81,5
+      Status : lulus
+
+      Rata-rata
+      (nilaiTeori + nilaiPraktek) /2
+  -->
+  <script>
+
+    let nama = "Reza Ibrahim";
+    let teori = 90;
+    let praktek = 90;
+    let rata_rata = (teori + praktek) / 2;
+    let kehadiran = 90;
+    let pelanggaran_berat = false;
+    let status = "";
+
+
+    if (teori < 75)
+    {
+      status = "tidak lulus (teori kurang)";
+    } else if (kehadiran < 90)
+    {
+      status = "tidak lulus (kehadiran kurang)";
+    } else if (praktek < 80)
+    {
+      status = "tidak lulus (praktek kurang)";
+    } else if (pelanggaran_berat == true)
+    {
+      status = "tidak lulus (pelanggaran tidak disiplin)";
+    } else if (rata_rata > 90)
+    {
+      status = "Lulus (predikat sangat baik)";
+    } else if (rata_rata > 85)
+    {
+      status = "Lulus (predikat baik)";
+    } else
+    {
+      status = "Lulus";
+    }
+    console.log(`Nama: ${nama}
+            Rata-rata: ${rata_rata}
+            Status: ${status}`)
+
+
+
+
+  </script>
+
+</body>
+
+</html>

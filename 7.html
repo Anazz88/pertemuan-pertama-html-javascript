@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tipe Data</title>
+</head>
+
+<body>
+  <!-- "" '' :string -->
+  <script>
+    const nama_depan = "Reza";
+    const nama_belakang = "Ibrahim";
+    // ``: template literal disebut backclick
+    // interpolation :${}
+    let nama = "Budi";
+    let alamat = "Bekasi";
+    let pesan = `halo ${nama}, tinggal di ${alamat} yahh.`;
+    let angka1 = 1;
+    let angka2 = 1;
+
+    let a = 5;
+    a += 10;
+    console.log(a);
+    let username = "admin";
+    let password = "admin";
+    // ==,=== nilai + tipe data, !=: tidak sama dengan, !==
+    // >, <, >=, <=
+
+    if (username == "admin"){
+      console.log("iyaa benerr")
+    }
+
+    console.log(5 === "5"); //false
+    console.log(5 > 10);
+    console.log(5 < 10);
+
+    if(username == "admin" && password == "123"){
+      console.log("anda berhasil login");
+    }else{
+      console.log('login gagal')
+    }
+
+    // operator ternary : short if
+    let umur = 20;
+    let status = (umur => 20 ) ? 'Dewasa' : 'Anak-anak';
+    // cara baca short if status yang di atas :  kondisi ? nilaiTrueJika : nilaiFalseJika;
+    console.log(status);
+
+    switch(username){
+      case "admin":
+        console.log("Iya itu admin");
+        break;
+        default:
+          console.log("Bukan admin");
+    }
+
+
+    let kota = "jakarta";
+    let tarif = "";
+    let berat = 10;
+    total_ongkir = 0;
+
+
+    console.log("hasilnya adalah:", angka1 + angka2);
+    console.log(`hasilnya adalah: ${angka1 + angka2}`);
+    console.log(nama_depan + " " + nama_belakang);
+    console.log(pesan)
+    console.log(`hasil perkalian dari 10 * 10 adalah : ${10 * 10}`);
+
+  </script>
+
+</body>
+
+</html>

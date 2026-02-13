@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form HTML</title>
+  <!-- internal css -->
+  <style>
+    body {
+      background-color: pink;
+      font-family: Arial, Helvetica, sans-serif;
+    }
+
+    label {
+      display: block;
+      font-weight: bold;
+      margin-bottom: 5px;
+      margin-top: 5px;
+    }
+
+    input[type='text'],
+    input[type='email'],
+    input[type='date'],
+    select {
+      width: 95%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+    }
+
+    button {
+      padding: 10px;
+      background-color: green;
+      color: white;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 16px;
+      margin-top: 10px;
+    }
+
+    button:hover {
+      background-color: blue;
+    }
+
+    .title h1:first-child {
+      color: blue;
+    }
+
+    h1 {
+      color: green;
+    }
+
+    .container {
+      width: 400px;
+      margin: 20px auto;
+      background-color: white;
+      padding: 50px;
+      border-radius: 8px;
+      box-shadow: 0 4px 10px #000;
+    }
+
+    .form-group {
+      margin-bottom: 10px;
+    }
+
+    .radio-group,
+    .checkbox-group {
+      display: flex;
+      gap: 10px;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- class: bisa lebih dari 1 dan pengebutan untuk selector di css dengan tanda . (titik) exp: .title {blabla} -->
+  <!-- id: unik tidak boleh sama/tunggal hanya 1 penyebutan untuk selctor id di css dengan tanda # exp: #title {blabla}-->
+  <div class="container">
+    <div id="title" class="title">
+      <h1>Ini Data Peserta</h1>
+
+    </div>
+    <form action="" method="post">
+      <div class="form-group">
+        <label for="">Nama Lengkap</label>
+        <input type="text" placeholder="Isi Nama Lengkap anda">
+      </div>
+      <div class="form-group">
+        <label for="">Email</label>
+        <input type="email" placeholder="ex: logistik@gmail.com">
+      </div>
+      <div class="form-group">
+        <label for="">Tanggal Lahir</label>
+        <input type="date">
+      </div>
+      <div class="form-group">
+        <label for="">Agama</label>
+        <select name="agama" id="agama">
+          <option value="">pilih agama kalian</option>
+          <option value="">Islam</option>
+          <option value="">Kristen</option>
+          <option value="">Budha</option>
+          <option value="">Hindu</option>
+          <option value="">Lainnya</option>
+        </select>
+        <div class="form-group">
+          <label for="Jenis Kelamin"></label>
+          <div class="radio-group">
+          </div>
+          <input type="radio" name="jenis Kelamin" id="jenis_kelamin" value="L"> Laki-laki
+          <input type="radio" name="jenis Kelamin" id="jenis_kelamin" value="P"> Perempuan
+
+        </div>
+
+      </div>
+      <div class="form-group">
+        <div class="form-group">
+          <label for="">Hobi</label>
+          <div class="checkbox-group">
+            <input type="checkbox" id="hobi"> Menggambar
+            <input type="checkbox" id="hobi"> Membaca
+            <input type="checkbox" id="hobi"> Berenang
+            <input type="checkbox" id="hobi"> Memasak
+        </div>
+        </div>
+      </div>
+      <button>simpan</button>
+
+
+
+    </form>
+  </div>
+
+</body>
+
+</html>

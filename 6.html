@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Belajar Javascript</title>
+</head>
+<body>
+  
+  <script>
+      // variabel : sebuah wadah yang bisa menampung apapun, huruf, angka, unik
+      // let: tidak bisa ledeclare, var, const: nilai tetap;
+      const nama = "Reza";
+      let hp = "082274288014";
+      hp = "082274288014";
+      var alamat = "Bekasi";
+      var alamat = "Jakarta";
+
+      // {}: Object, []: array
+      const peserta = {
+        nama: "Budi"
+      };
+      // immutable: nilai tetap
+      const pesertaBaru = {
+        ...peserta, 
+        nama: "Wawan"
+      }
+      peserta.alamat = "Bekasi";
+      console.log(peserta); //{nama: wawan, nama: budi} 
+
+      console.log(peserta);
+      peserta.nama = "Wawan";
+      console.log(peserta.nama);
+
+      document.write = "Tes kami sedang belajar javascript";
+      console.log("alamat : ", alamat);
+      console.log(hp)
+      console.log(nama)
+  </script>
+</body>
+</html>
